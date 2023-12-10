@@ -1,21 +1,5 @@
 # Welcome to the Microsoft Wiki!
 
-<!-- New banner 12/11/2023 -->
-<div id="dccn-6b2b7c20-1812-4131-9348-0a412173a260"></div>
-<script type='text/javascript'>
-    (function() {
-        const scriptId = '6b2b7c20-1812-4131-9348-0a412173a260';
-        const bannerHeight = 250; /* Override banner height */
-        const bannerWidth = 300; /* Override banner witdh */
-        const embedType = 'banner'; /* Set embed type: inline, banner */
-
-        const script = document.createElement('script');
-        script.defer = true;
-        script.src = `https://dmc.partner.microsoft.com/dccn/api/embedded-campaigns/js?id=${scriptId}&height=${bannerHeight}&width=${bannerWidth}&embedType=${embedType}`;
-        document.body.append(script);
-    })();
-</script>
-
 Welcome to the Microsoft Wiki, your comprehensive source for information about Microsoft's products, services, and technologies. Whether you're a tech enthusiast, developer, or just curious about Microsoft's innovations, you'll find a wealth of knowledge here.
 
 ## Getting Started
